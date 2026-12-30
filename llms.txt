@@ -1,6 +1,6 @@
 # The Latelys
 
-> A seating puzzle for iPhone, coming soon. Call a family of ghosts to the sofa in the right order until everybody shows up in the photo. 36 free portraits.
+> A portrait puzzle for iPhone, coming soon. Call a family of ghosts to the sofa in the right order until everybody shows up in the photo. 36 free portraits.
 
 Fifteen Victorian ghosts, each with one rule that never changes, are called to a sofa one at a time. Each call seats the ghost in the next place from the left and lets in one breath of light; every seated ghost becomes clearer if it has what it wants. The calling order is also the seating order, so one choice decides both time and neighbours. Three glass plates per portrait; no timers, no lives, no ads, no account, offline.
 
