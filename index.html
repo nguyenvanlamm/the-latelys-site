@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Latelys: a seating puzzle with a family of ghosts</title>
+<meta name="description" content="A seating puzzle for iPhone, coming soon. Call a family of ghosts to the sofa in the right order until everybody shows up in the photo. 36 free portraits.">
+<link rel="canonical" href="https://nguyenvanlamm.github.io/the-latelys-site/">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="theme-color" content="#F3C9A9">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Latelys">
+<meta property="og:title" content="The Latelys: a seating puzzle with a family of ghosts">
+<meta property="og:description" content="A seating puzzle for iPhone, coming soon. Call a family of ghosts to the sofa in the right order until everybody shows up in the photo. 36 free portraits.">
+<meta property="og:url" content="https://nguyenvanlamm.github.io/the-latelys-site/">
+<meta property="og:image" content="https://nguyenvanlamm.github.io/the-latelys-site/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Latelys: a cutaway house with framed portraits of ghosts on its walls, and the family on a green sofa inside a gilt frame.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "name": "The Latelys", "description": "A seating puzzle for iPhone, coming soon. Call a family of ghosts to the sofa in the right order until everybody shows up in the photo. 36 free portraits.", "url": "https://nguyenvanlamm.github.io/the-latelys-site/", "image": "https://nguyenvanlamm.github.io/the-latelys-site/assets/og.jpg", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "genre": ["Puzzle"], "gamePlatform": "iPhone", "inLanguage": "en", "author": {"@type": "Person", "name": "Nguyen Van Lam"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The first three rooms, 36 portraits, are free, and so is Tonight's Portrait every day. Two optional purchases, each paid once: The Rest of the House ($3.99) opens four more rooms with 48 portraits, and A Resident Medium ($1.99) means the two helpers never run out."}}, {"@type": "Question", "name": "Can I lose?", "acceptedAnswer": {"@type": "Answer", "text": "A portrait can fail: if one ghost has not fully shown up when the sofa is full and everybody has held still, the glass plate is spoiled. You have three plates for a portrait, and new ones are free and immediate. The fewer plates you need, the finer the frame."}}, {"@type": "Question", "name": "What are the helpers?", "acceptedAnswer": {"@type": "Answer", "text": "Excuse Me lets the last ghost get up again. Whisper tells you who should come next, and first sends back anybody who has already ruined the plate. You start with three of each and earn more by taking portraits."}}, {"@type": "Question", "name": "Is it scary?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Latelys are vain relatives, not monsters: a grandfather in a nightcap, an aunt who loves lamps, a cat that sits only where somebody already sits."}}, {"@type": "Question", "name": "Does it need an account or the internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, no advertising and no data collection, and the game plays offline. Progress stays on your iPhone."}}, {"@type": "Question", "name": "When is it out?", "acceptedAnswer": {"@type": "Answer", "text": "The Latelys is coming to the App Store for iPhone. This page will link to it on the day it is out."}}]}]}
+</script>
+<link rel="preload" href="assets/bigshot_one.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.parlour{background:#DE6783 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='65' height='92'%3E%3Cg fill='%23CF5676'%3E%3Cpath fill-rule='evenodd' d='M32.5 6C44.0 17.6 50.0 28.0 50.0 40.2C50.0 52.4 42.0 58.2 32.5 64C23.0 58.2 15.0 52.4 15.0 40.2C15.0 28.0 20.9 17.6 32.5 6ZM32.5 18C38.8 25.4 42.0 32.1 42.0 39.8C42.0 47.6 37.6 51.3 32.5 55C27.4 51.3 23.0 47.6 23.0 39.8C23.0 32.1 26.2 25.4 32.5 18ZM32.5 27C35.5 31.6 37.0 35.7 37.0 40.6C37.0 45.4 34.9 47.7 32.5 50C30.1 47.7 28.0 45.4 28.0 40.6C28.0 35.7 29.5 31.6 32.5 27ZM0 52C7.9 60.8 12.0 68.7 12.0 78.0C12.0 87.2 6.5 91.6 0 96C-6.5 91.6 -12.0 87.2 -12.0 78.0C-12.0 68.7 -7.9 60.8 0 52ZM65 52C72.9 60.8 77.0 68.7 77.0 78.0C77.0 87.2 71.5 91.6 65 96C58.5 91.6 53.0 87.2 53.0 78.0C53.0 68.7 57.1 60.8 65 52ZM0 -40C7.9 -31.2 12.0 -23.3 12.0 -14.0C12.0 -4.8 6.5 -0.4 0 4C-6.5 -0.4 -12.0 -4.8 -12.0 -14.0C-12.0 -23.3 -7.9 -31.2 0 -40ZM65 -40C72.9 -31.2 77.0 -23.3 77.0 -14.0C77.0 -4.8 71.5 -0.4 65 4C58.5 -0.4 53.0 -4.8 53.0 -14.0C53.0 -23.3 57.1 -31.2 65 -40Z'/%3E%3C/g%3E%3C/svg%3E")}.kitchen{background:#C7D59B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cg fill='%23B3C583'%3E%3Cpath d='M0 0H44V1.6H0ZM0 0V44H1.6V0Z'/%3E%3Cellipse cx='22' cy='14' rx='3.5' ry='6'/%3E%3Cellipse cx='22' cy='30' rx='3.5' ry='6'/%3E%3Cellipse cx='14' cy='22' rx='6' ry='3.5'/%3E%3Cellipse cx='30' cy='22' rx='6' ry='3.5'/%3E%3C/g%3E%3C/svg%3E")}.music{background:#8FB6C9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='60'%3E%3Cg fill='%237DA7BC'%3E%3Cpath d='M0 0H13V60H0ZM17 0H19V60H17ZM46 0H48V60H46Z'/%3E%3Cpath d='M26 20C20 34 26 44 32.5 44S45 34 39 20H36.5C41 33 37 40 32.5 40S24 33 28.5 20ZM31.7 22H33.3V49H31.7Z'/%3E%3C/g%3E%3C/svg%3E")}.library{background:#E0A24F url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='72'%3E%3Cg fill='%23D29240'%3E%3Cpath fill-rule='evenodd' d='M24 3L46 36L24 69L2 36ZM24 9L42 36L24 63L6 36ZM24 27L30 36L24 45L18 36ZM0 -9L6 0L0 9ZM48 -9L42 0L48 9ZM0 63L6 72L0 81ZM48 63L42 72L48 81Z'/%3E%3C/g%3E%3C/svg%3E")}.nursery{background:#F2CE6B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='%23E4BA4E'%3E%3Cpath d='M16.0 9.0L18.4 14.7L24.6 15.2L19.9 19.3L21.3 25.3L16.0 22.1L10.7 25.3L12.1 19.3L7.4 15.2L13.6 14.7ZM48.0 42.0L49.6 45.8L53.7 46.1L50.6 48.8L51.5 52.9L48.0 50.7L44.5 52.9L45.4 48.8L42.3 46.1L46.4 45.8Z'/%3E%3Ccircle cx='48' cy='14' r='2.4'/%3E%3Ccircle cx='16' cy='50' r='2.4'/%3E%3C/g%3E%3C/svg%3E")}
+.roof{text-align:center;color:var(--onink);background:linear-gradient(var(--plum),var(--plum));clip-path:polygon(50% 0,100% 100%,0 100%);padding:clamp(70px,13vw,150px) 20% 22px;margin:0 -14px;position:relative}
+.roof h1{font-size:clamp(44px,10.5vw,112px);line-height:.92}
+.roof h1 span{display:block;font-size:.42em}
+.attic{background:var(--ink);color:var(--onink);text-align:center;padding:24px 22px 28px}
+.attic p{font-size:clamp(21px,2.8vw,28px);line-height:1.35;max-width:30em;margin:0 auto 16px}
+.soon{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;border-radius:24px;padding:10px 24px;font-size:20px}
+.facts{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px;align-items:center}
+#sitting{border:2px solid var(--ink);border-radius:9px;overflow:hidden;background:#C7D59B;box-shadow:0 4px 0 var(--ink)}
+#sitting:not(.live) .hall,#sitting:not(.live) .say,#sitting:not(.live) .sofa{display:none}
+#sitting.live>img{display:none}
+#sitting.taken{outline:12px solid var(--gold);outline-offset:-2px}
+.say{margin:0;background:var(--ink);color:var(--onink);font-weight:700;text-align:center;padding:9px 12px;min-height:46px}
+.sofa{list-style:none;margin:0;padding:22px 34px 0;display:grid;grid-template-columns:repeat(3,1fr);background:linear-gradient(transparent 92px,var(--ink) 92px 95px,#74B29D 95px calc(100% - 56px),#235447 calc(100% - 56px)) no-repeat 34px 0/calc(100% - 68px) 100%,var(--rose,#DE6783)}
+.sofa li{text-align:center;color:var(--onink);height:262px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:7px;line-height:1.15}
+.sofa .ghost{position:absolute;bottom:50px;left:50%;transform:translateX(-50%);width:112px;transition:opacity .4s}
+.sofa li>b{min-height:20px}
+.pips{display:flex;gap:4px;justify-content:center;margin:4px 0}.pips i{width:12px;height:12px;border:2px solid currentColor;border-radius:50%}.pips .lit{background:var(--gold)}
+.hall{display:flex;gap:10px;padding:14px;min-height:196px;align-items:stretch;justify-content:center}
+.hall button{flex:1;max-width:230px;font:500 17px/1.2 Cabin,sans-serif;color:var(--ink);background:var(--cream);border:2px solid var(--ink);border-radius:36px 36px 9px 9px;box-shadow:0 3px 0 var(--ink);padding:8px;cursor:pointer;display:flex;flex-direction:column;align-items:center}
+.hall button:active{transform:translateY(3px);box-shadow:none}.hall button:disabled{opacity:.4;cursor:default}
+.hall button>span[aria-hidden]:first-child{height:76px;overflow:hidden}.hall strong{font:400 21px Bigshot,serif}.hall small{font-size:16px}
+.hall [data-again]{align-self:center;flex:none;border-radius:26px;padding:14px 26px;background:var(--ink);color:var(--onink);font-weight:700;font-size:19px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;margin:0;padding:0}
+.frames li{background:var(--cream);border:12px solid var(--gold);outline:2.5px solid var(--ink);box-shadow:inset 0 0 0 2.5px var(--ink),0 8px 0 rgba(67,28,59,.3);padding:20px 20px 22px}
+.frames li:nth-child(2){border-color:#D9DCE4;margin-top:26px}.frames li:nth-child(3){border-color:#A9713F;margin-top:8px}
+.frames h3{font-size:25px;margin-bottom:8px}.frames p{margin:0}
+.kin{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;list-style:none;padding:0;margin:0 0 22px}
+.kin li{background:var(--cream);border:2px solid var(--ink);border-radius:70px 70px 8px 8px;padding:14px 10px 14px;text-align:center;font-size:17px;line-height:1.25}
+.kin span{display:grid;place-items:center;height:166px}.kin h3{font-size:21px;margin:4px 0 5px}
+.shots{display:flex;gap:18px;justify-content:center}.shots img{border:3px solid var(--ink);border-radius:24px;width:100%;max-width:270px;height:auto;min-width:0;flex:1 1 0}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price h3{font-size:25px}.price b{display:block;font-size:22px;margin:6px 0}
+details{border-bottom:2px solid var(--ink)}details:last-child{border:0}summary{font-weight:700;font-size:20px;padding:13px 0;cursor:pointer}details p{margin:0 0 16px;max-width:42em}
+@media(max-width:900px){.two{grid-template-columns:1fr}.kin{grid-template-columns:repeat(3,1fr)}.frames,.price{grid-template-columns:1fr}.frames li:nth-child(n){margin-top:0}}
+@media(max-width:480px){.kin{grid-template-columns:repeat(2,1fr)}.sofa{padding-inline:14px;background-position:14px 0;background-size:calc(100% - 28px) 100%,auto}.hall{padding:10px 8px;gap:7px}.hall small{font-size:15px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="house"><nav aria-label="Pages"><a class="brand" href="./"><img src="assets/icon.png" width="42" height="42" alt="">The Latelys</a><a href="./#family">The family</a><a href="./#cost">What it costs</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<div class="roof"><h1><span>The</span>Latelys</h1></div>
+</header>
+<main class="house">
+<div class="attic">
+<p>A family of ghosts finally sits for its portrait. Call them to the sofa one at a time, in the right order, and everybody shows up in the photograph.</p>
+<span class="soon">Coming soon to the App Store</span>
+<ul class="facts"><li>36 free portraits</li><li>One new every day</li><li>No ads</li><li>Plays offline</li></ul>
+</div>
+<section class="floor parlour" id="play"><h2>Take the first portrait</h2>
+<div class="two">
+<div id="sitting">
+<img src="assets/sitting.webp" width="390" height="844" alt="A portrait in the game: Viola, Twirl and Wick on the sofa, half shown, and three ghosts waiting below.">
+<p class="say" role="status">Who comes first?</p>
+<ol class="sofa" aria-label="The sofa"></ol>
+<div class="hall" role="group" aria-label="Who waits in the hall"></div>
+</div>
+<div class="sign"><p><strong>Tap a ghost to call it.</strong> It takes the first empty place, and one breath of light comes in.</p><p>Each breath fills one dot of every ghost that has what it wants. All dots full on a full sofa, and the portrait is taken.</p><p>The catch: whoever you call next also sits next.</p></div>
+</div></section>
+<section class="floor kitchen" id="how"><h2>One order decides two things</h2>
+<ol class="frames">
+<li><h3>How long they pose</h3><p>The first ghost you call sits through every breath, the last through hardly any. Ambrose needs four. The baby cannot sit still for more than three.</p></li>
+<li><h3>Who sits beside whom</h3><p>The sofa fills from the left. Maud shows up beside a light, Bartleby beside a cake, and Vesper never beside a candle.</p></li>
+<li><h3>What it earns</h3><p>Three glass plates for every portrait. A gilt frame on the first, silver on the second, oak on the third, and all of them hang in the room they were taken in.</p></li>
+</ol></section>
+<section class="floor music" id="family"><h2>Meet some of the family</h2>
+<ul class="kin"><li><span data-ghost="ambrose"></span><h3>Ambrose</h3>Shows up anywhere, but takes four breaths. Call him early.</li><li><span data-ghost="viola"></span><h3>Viola</h3>Needs light in the room. Then she plays.</li><li><span data-ghost="twirl"></span><h3>Twirl</h3>Shows up as soon as there is music.</li><li><span data-ghost="crumb"></span><h3>Mrs. Crumb</h3>Once she is fully here, there is cake.</li><li><span data-ghost="elbow"></span><h3>Elbow</h3>Must have one side of him open.</li><li><span data-ghost="bartleby"></span><h3>Bartleby</h3>Wants to sit right beside the cake.</li></ul>
+<div class="two" style="align-items:center"><div class="shots"><img src="assets/house.webp" srcset="assets/house.webp 390w, assets/house@2x.webp 780w" sizes="(max-width:640px) 44vw, 270px" width="390" height="844" loading="lazy" decoding="async" alt="The house, cut open: the Parlour with twelve framed ghost portraits on rose wallpaper, and the Kitchen below."><img src="assets/taken.webp" srcset="assets/taken.webp 390w, assets/taken@2x.webp 780w" sizes="(max-width:640px) 44vw, 270px" width="390" height="844" loading="lazy" decoding="async" alt="A portrait that worked: six ghosts on the sofa inside a gilt frame, with the words Everybody showed up."></div>
+<div class="sign"><p>Fifteen ghosts live in seven rooms. Each has one rule, and it never changes, so you get to know them the way one knows relatives.</p><p>84 portraits hang in the house, and Tonight's Portrait brings one more every day.</p></div></div></section>
+<section class="floor library" id="cost"><h2>What it costs</h2>
+<div class="price">
+<div class="sign"><h3>Three rooms</h3><b>Free</b><p>The Parlour, The Kitchen and The Music Room: 36 portraits, and Tonight's Portrait every day.</p></div>
+<div class="sign"><h3>The Rest of the House</h3><b>$3.99, once</b><p>The Library, The Nursery, The Attic and The Ballroom: 48 more portraits and six more ghosts.</p></div>
+<div class="sign"><h3>A Resident Medium</h3><b>$1.99, once</b><p>The two helpers, Excuse Me and Whisper, never run out.</p></div>
+</div>
+<p style="background:var(--cream);border:2px solid var(--ink);border-radius:6px;display:inline-block;padding:6px 14px;margin:22px 0 0">Prices in US dollars; the App Store shows yours. Both purchases can be restored.</p></section>
+<section class="floor nursery" id="questions"><h2>Questions</h2>
+<div class="sign"><details><summary>What does it cost?</summary><p>The first three rooms, 36 portraits, are free, and so is Tonight's Portrait every day. Two optional purchases, each paid once: The Rest of the House ($3.99) opens four more rooms with 48 portraits, and A Resident Medium ($1.99) means the two helpers never run out.</p></details><details><summary>Can I lose?</summary><p>A portrait can fail: if one ghost has not fully shown up when the sofa is full and everybody has held still, the glass plate is spoiled. You have three plates for a portrait, and new ones are free and immediate. The fewer plates you need, the finer the frame.</p></details><details><summary>What are the helpers?</summary><p>Excuse Me lets the last ghost get up again. Whisper tells you who should come next, and first sends back anybody who has already ruined the plate. You start with three of each and earn more by taking portraits.</p></details><details><summary>Is it scary?</summary><p>No. The Latelys are vain relatives, not monsters: a grandfather in a nightcap, an aunt who loves lamps, a cat that sits only where somebody already sits.</p></details><details><summary>Does it need an account or the internet?</summary><p>No. There is no account, no advertising and no data collection, and the game plays offline. Progress stays on your iPhone.</p></details><details><summary>When is it out?</summary><p>The Latelys is coming to the App Store for iPhone. This page will link to it on the day it is out.</p></details></div></section>
+<footer><p><a href="support.html">Support</a><a href="privacy.html">Privacy</a></p><p>The Latelys is a game by Nguyen Van Lam.</p><p>Typefaces: Bigshot One and Cabin Condensed, SIL Open Font License 1.1 (<a style="margin:0;padding:0;display:inline" href="assets/bigshot_one_ofl.txt">Bigshot One</a>, <a style="margin:0;padding:0;display:inline" href="assets/cabin_condensed_ofl.txt">Cabin Condensed</a>).</p></footer>
+</main>
+<script src="assets/ghosts.js" defer></script>
+<script src="assets/sitting.js" defer></script>
+</body>
+</html>
